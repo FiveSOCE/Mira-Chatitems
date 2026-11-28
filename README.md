@@ -2,28 +2,18 @@
 
 Clickable view-only chat links for items, inventories, ender chests and backpacks.
 
-The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
-
 ## Downloads and compatibility
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraChatitems_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Chatitems/releases/download/dev-1.18.2/MiraChatitems_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not published | [Check releases](https://github.com/FiveSOCE/Mira-Chatitems/releases) |
+| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Chatitems/releases) |
 
-Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
+**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+
+**Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Chatitems/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Chatitems) · [All releases](https://github.com/FiveSOCE/Mira-Chatitems/releases)
-
-## Download
-
-**Latest compatibility release: v0.1.8**
-
-[**Download MiraChatItems-0.1.8.jar**](https://github.com/FiveSOCE/Mira-Chatitems/releases/download/v0.1.8/MiraChatItems-0.1.8.jar)
-
-[View all releases](https://github.com/FiveSOCE/Mira-Chatitems/releases)
-
-Clickable, view-only chat links for player items and storage.
 
 ## Player usage
 
