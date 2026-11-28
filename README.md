@@ -1,12 +1,14 @@
 
-## Version-specific source branches
+## Downloads and compatibility
 
-- **Modern Paper 1.21.11 and newer:** [main](https://github.com/FiveSOCE/Mira-Chatitems/tree/main) (existing implementation, retained unchanged).
-- **Legacy Paper 1.18.2 / Java 17:** [compat/1.18.2](https://github.com/FiveSOCE/Mira-Chatitems/tree/compat/1.18.2) (migration branch, with an automated compile check).
+| Server target | Java | Final JAR name | Download |
+| --- | --- | --- | --- |
+| **Paper 1.18.2** | 17 | Not published | [Check legacy build artifacts](https://github.com/FiveSOCE/Mira-Chatitems/actions) — no direct release JAR verified |
+| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not published | [Check releases](https://github.com/FiveSOCE/Mira-Chatitems/releases) |
 
-**Important:** The legacy branch explicitly targets the Paper 1.18.2 API, but runtime support and working release downloads are **not yet verified**. Do not substitute the modern JAR for the legacy version. The build workflow must pass and 1.18.2 server testing must be completed before this can be marked a supported release.
+Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
 
-# MiraChatItems
+[Legacy source](https://github.com/FiveSOCE/Mira-Chatitems/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Chatitems) · [All releases](https://github.com/FiveSOCE/Mira-Chatitems/releases)
 
 ## Download
 
@@ -33,3 +35,21 @@ Requires MiraCore. MiraBackpacks is optional.
 
 Release: https://github.com/FiveSOCE/Mira-ChatItems/releases/tag/v0.1.0
 SHA-256: `f77969a61d1b02d235c35c8b41e79b3f9f44e7d882a68777d758d823523df195`
+
+## Dependencies and installation
+
+- **Required:** MiraCore; matching Paper version and Java runtime.
+- **Optional integrations:** MiraBackpacks, Essentials, EssentialsChat.
+- Back up plugin data, remove old JARs, and restart after installing the appropriate release.
+
+## Permissions
+
+| Permission | Default | Description |
+| --- | --- | --- |
+| `mirachatitems.use` | true | Plugin permission |
+
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `/chatitem` | View MiraChatItems links and usage. |
