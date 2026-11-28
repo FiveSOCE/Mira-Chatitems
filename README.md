@@ -1,3 +1,8 @@
+# MiraChatItems
+
+Clickable view-only chat links for items, inventories, ender chests and backpacks.
+
+The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
 
 ## Downloads and compatibility
 
