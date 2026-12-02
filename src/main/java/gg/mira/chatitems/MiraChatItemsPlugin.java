@@ -23,7 +23,7 @@ import java.lang.reflect.Method;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
-public final class MiraChatItemsPlugin extends JavaPlugin implements Listener, CommandExecutor {
+public class MiraChatItemsPlugin extends JavaPlugin implements Listener, CommandExecutor {
     private static final LegacyComponentSerializer LEGACY = LegacyComponentSerializer.legacyAmpersand();
     private final Map<String, Snapshot> snapshots = new ConcurrentHashMap<>();
     private MiraCore core;

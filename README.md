@@ -1,4 +1,4 @@
-# MiraChatItems
+# ValkyriaChatItems
 
 Clickable view-only chat links for items, inventories, ender chests and backpacks.
 
@@ -6,14 +6,14 @@ Clickable view-only chat links for items, inventories, ender chests and backpack
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraChatitems_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Chatitems/releases/download/dev-1.18.2/MiraChatitems_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-Chatitems/releases) |
+| **Paper 1.18.2** | 17 | `MiraChatitems_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Chatitems/releases/download/dev-1.18.2/MiraChatitems_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaChatItems_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Chatitems/actions) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-Chatitems/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Chatitems) · [All releases](https://github.com/FiveSOCE/Mira-Chatitems/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-Chatitems/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-Chatitems) · [All releases](https://github.com/FiveSOCE/Valkyria-Chatitems/releases)
 
 ## Player usage
 
@@ -48,3 +48,7 @@ SHA-256: `f77969a61d1b02d235c35c8b41e79b3f9f44e7d882a68777d758d823523df195`
 | Command | Purpose |
 | --- | --- |
 | `/chatitem` | View MiraChatItems links and usage. |
+
+## Modern installation
+
+Fresh Valkyria data directory; no automatic legacy data import. Legacy Java integration contracts and permission nodes remain available during the coordinated rebrand. Never install both plugin JARs.
