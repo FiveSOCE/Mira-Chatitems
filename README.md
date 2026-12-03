@@ -7,9 +7,9 @@ Clickable view-only chat links for items, inventories, ender chests and backpack
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraChatitems_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Chatitems/releases/download/dev-1.18.2/MiraChatitems_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaChatItems_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Chatitems/actions) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaChatItems_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Chatitems/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaChatItems_1.21.11-26.3.jar) |
 
-**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 46888649182](https://github.com/FiveSOCE/Valkyria-Chatitems/actions/runs/46888649182)), source `c3ce29822e7812c579233330f7235097700162c3`. Published JAR SHA-256: `623acee1ca8704d3717836136a02e48b965f28bce5f4ce1e4a1a80f9e379fef6`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
